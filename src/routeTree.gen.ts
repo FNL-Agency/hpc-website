@@ -16,6 +16,7 @@ import { Route as CampaignsRouteImport } from './routes/campaigns'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as ResourcesRouteImport } from './routes/resources'
 import { Route as ScorecardRouteImport } from './routes/scorecard'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as WinsRouteImport } from './routes/wins'
 import { Route as ApiPublicBookCallRouteImport } from './routes/api/public/book-call'
 import { Route as LovableEmailTransactionalPreviewRouteImport } from './routes/lovable/email/transactional/preview'
@@ -55,6 +56,11 @@ const ScorecardRoute = ScorecardRouteImport.update({
   path: '/scorecard',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WinsRoute = WinsRouteImport.update({
   id: '/wins',
   path: '/wins',
@@ -80,6 +86,7 @@ export interface FileRoutesByFullPath {
   '/pricing': typeof PricingRoute
   '/resources': typeof ResourcesRoute
   '/scorecard': typeof ScorecardRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/wins': typeof WinsRoute
   '/api/public/book-call': typeof ApiPublicBookCallRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
@@ -92,6 +99,7 @@ export interface FileRoutesByTo {
   '/pricing': typeof PricingRoute
   '/resources': typeof ResourcesRoute
   '/scorecard': typeof ScorecardRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/wins': typeof WinsRoute
   '/api/public/book-call': typeof ApiPublicBookCallRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
@@ -105,6 +113,7 @@ export interface FileRoutesById {
   '/pricing': typeof PricingRoute
   '/resources': typeof ResourcesRoute
   '/scorecard': typeof ScorecardRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/wins': typeof WinsRoute
   '/api/public/book-call': typeof ApiPublicBookCallRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
@@ -119,6 +128,7 @@ export interface FileRouteTypes {
     | '/pricing'
     | '/resources'
     | '/scorecard'
+    | '/sitemap.xml'
     | '/wins'
     | '/api/public/book-call'
     | '/lovable/email/transactional/preview'
@@ -131,6 +141,7 @@ export interface FileRouteTypes {
     | '/pricing'
     | '/resources'
     | '/scorecard'
+    | '/sitemap.xml'
     | '/wins'
     | '/api/public/book-call'
     | '/lovable/email/transactional/preview'
@@ -143,6 +154,7 @@ export interface FileRouteTypes {
     | '/pricing'
     | '/resources'
     | '/scorecard'
+    | '/sitemap.xml'
     | '/wins'
     | '/api/public/book-call'
     | '/lovable/email/transactional/preview'
@@ -156,6 +168,7 @@ export interface RootRouteChildren {
   PricingRoute: typeof PricingRoute
   ResourcesRoute: typeof ResourcesRoute
   ScorecardRoute: typeof ScorecardRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   WinsRoute: typeof WinsRoute
   ApiPublicBookCallRoute: typeof ApiPublicBookCallRoute
   LovableEmailTransactionalPreviewRoute: typeof LovableEmailTransactionalPreviewRoute
@@ -212,6 +225,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ScorecardRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/wins': {
       id: '/wins'
       path: '/wins'
@@ -244,6 +264,7 @@ const rootRouteChildren: RootRouteChildren = {
   PricingRoute: PricingRoute,
   ResourcesRoute: ResourcesRoute,
   ScorecardRoute: ScorecardRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
   WinsRoute: WinsRoute,
   ApiPublicBookCallRoute: ApiPublicBookCallRoute,
   LovableEmailTransactionalPreviewRoute: LovableEmailTransactionalPreviewRoute,
