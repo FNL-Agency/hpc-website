@@ -11,7 +11,7 @@ export const SITE_LINKS = {
   /** Dan's booking link. */
   BOOKING_URL: 'https://calendar.app.google/o63mb9Mk4tK6Sh1X9',
   /** Luma event page for Capital Campaigns Live. Dan plans to move to Circle. */
-  WEBINAR_URL: '',
+  WEBINAR_URL: 'https://luma.com/capitalcampaigns',
   /** HPC company page on LinkedIn. */
   LINKEDIN_URL: '',
   /** Privacy policy — page does not exist yet. */
