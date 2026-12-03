@@ -43,7 +43,7 @@ function ResourcesPage() {
                 <p className="featured-webinar-sub">A monthly 90-minute webinar for nonprofit leaders. Dan plus a rotating guest from a real campaign. Real numbers, real questions from the room. People sign up two months out — for good reason.</p>
                 <div className="featured-webinar-topic">
                   <span className="featured-webinar-topic-label">Next session</span>
-                  <p className="featured-webinar-topic-title">"How small teams beat big consultancies on campaign close rates."</p>
+                  <p className="featured-webinar-topic-title">"Unlocking Your Vision - Capital Campaigns in 2027."</p>
                 </div>
                 <div className="featured-webinar-ctas">
                   <ExternalLink href={SITE_LINKS.WEBINAR_URL} className="btn btn-primary">Reserve your seat <span className="arrow">→</span></ExternalLink>
