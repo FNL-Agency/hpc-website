@@ -9,6 +9,7 @@ const BookingRequest = z.object({
 });
 
 export const Route = createFileRoute('/api/public/book-call')({
+  staticData: { sitemap: false },
   server: {
     handlers: {
       POST: async ({ request }) => {

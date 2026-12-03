@@ -9,9 +9,13 @@ import { ExternalLink } from '../components/Links';
 import { SITE_LINKS } from '../config/links';
 
 export const Route = createFileRoute('/resources')({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: 'Resources — HPC' },
+      { property: 'og:type', content: 'website' },
+      { name: 'twitter:card', content: 'summary_large_image' },
+      { property: 'og:url', content: 'https://www.hpc.agency/resources' },
       { name: 'description', content: 'Free tools, plain-English guides and a monthly capital campaigns webinar for nonprofit leaders.' },
       { property: 'og:title', content: 'Resources — HPC' },
       { property: 'og:description', content: 'Free tools, plain-English guides and a monthly capital campaigns webinar for nonprofit leaders.' },

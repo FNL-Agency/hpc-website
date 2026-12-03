@@ -11,9 +11,13 @@ import colourBarsAsset from '../assets/hpc-colour-bars.png.asset.json';
 import blueBlocksAsset from '../assets/hpc-blue-blocks.png.asset.json';
 
 export const Route = createFileRoute('/')({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: 'HPC — Capital campaigns, designed for the small nonprofit' },
+      { property: 'og:type', content: 'website' },
+      { name: 'twitter:card', content: 'summary_large_image' },
+      { property: 'og:url', content: 'https://www.hpc.agency/' },
       { name: 'description', content: 'The Capital Campaign Accelerator: coaching, system and community for nonprofits running $1M–$5M campaigns — without a six-figure feasibility study to start.' },
       { property: 'og:title', content: 'HPC — Capital campaigns, designed for the small nonprofit' },
       { property: 'og:description', content: 'The Capital Campaign Accelerator: coaching, system and community for nonprofits running $1M–$5M campaigns — without a six-figure feasibility study to start.' },

@@ -7,9 +7,13 @@ import { Link } from '@tanstack/react-router';
 import { BookLink } from '../components/Links';
 
 export const Route = createFileRoute('/pricing')({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: 'Pricing — HPC' },
+      { property: 'og:type', content: 'website' },
+      { name: 'twitter:card', content: 'summary_large_image' },
+      { property: 'og:url', content: 'https://www.hpc.agency/pricing' },
       { name: 'description', content: 'Published, flat-rate pricing for capital campaign coaching. Starts at $2,500/month with a 90-day money-back guarantee. No hourly billing, no six-figure retainers.' },
       { property: 'og:title', content: 'Pricing — HPC' },
       { property: 'og:description', content: 'Published, flat-rate pricing for capital campaign coaching. Starts at $2,500/month with a 90-day money-back guarantee. No hourly billing, no six-figure retainers.' },

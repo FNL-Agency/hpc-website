@@ -7,9 +7,13 @@ import { Link } from '@tanstack/react-router';
 import { BookLink } from '../components/Links';
 
 export const Route = createFileRoute('/campaigns')({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: 'The Capital Campaign Accelerator — HPC' },
+      { property: 'og:type', content: 'website' },
+      { name: 'twitter:card', content: 'summary_large_image' },
+      { property: 'og:url', content: 'https://www.hpc.agency/campaigns' },
       { name: 'description', content: 'A capital campaign system for organizations that do not have a campaign team. Assessment, 90-day plan, weekly coaching, and a 90-day money-back guarantee.' },
       { property: 'og:title', content: 'The Capital Campaign Accelerator — HPC' },
       { property: 'og:description', content: 'A capital campaign system for organizations that do not have a campaign team. Assessment, 90-day plan, weekly coaching, and a 90-day money-back guarantee.' },

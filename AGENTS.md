@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Scorecard contact capture uses a validated public server function with insert-only database access; results unlock only after storage succeeds, and owner email failures never discard saved submissions.
+- Derive the sitemap from router staticData.sitemap decisions; include public content only and omit lastmod without authoritative page-specific timestamps so new routes cannot silently leak internal pages.

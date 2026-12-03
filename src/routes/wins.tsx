@@ -4,9 +4,13 @@ import { BookLink } from '../components/Links';
 import { WinsGridSection } from '../components/Wins';
 
 export const Route = createFileRoute('/wins')({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: 'Member Wins — HPC' },
+      { property: 'og:type', content: 'website' },
+      { name: 'twitter:card', content: 'summary_large_image' },
+      { property: 'og:url', content: 'https://www.hpc.agency/wins' },
       { name: 'description', content: 'Google reviews and campaign milestones from members of the Capital Campaign Accelerator, shared with their permission.' },
       { property: 'og:title', content: 'Member Wins — HPC' },
       { property: 'og:description', content: 'Google reviews and campaign milestones from members of the Capital Campaign Accelerator, shared with their permission.' },

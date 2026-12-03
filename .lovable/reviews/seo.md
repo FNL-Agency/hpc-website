@@ -1,10 +1,10 @@
 # SEO foundations review
 
-1 finding is failing. These checks are current; they do not measure Google rankings or traffic.
+The sitemap correction is complete and verified in preview, awaiting scanner confirmation and publication. The earlier foundations checks do not measure Google rankings or traffic.
 
 | Finding | Level | State |
 |---|---|---|
-| Add a sitemap | low | failing |
+| Add a sitemap | low | fixed |
 | Home page is reachable | low | passing |
 | AI assistants can see your site as markdown | low | passing |
 | Search engines see your fully-rendered pages | low | passing |

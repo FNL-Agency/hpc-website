@@ -9,9 +9,13 @@ import danPortraitAsset from '../assets/dan-hussey.webp.asset.json';
 import blueFlagAsset from '../assets/hpc-blue-flag.png.asset.json';
 
 export const Route = createFileRoute('/about')({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: 'About HPC' },
+      { property: 'og:type', content: 'website' },
+      { name: 'twitter:card', content: 'summary_large_image' },
+      { property: 'og:url', content: 'https://www.hpc.agency/about' },
       { name: 'description', content: 'Thirty years of capital campaign work for Canadian nonprofits, rebuilt into a model the small-to-mid-sized organization can afford to run.' },
       { property: 'og:title', content: 'About HPC' },
       { property: 'og:description', content: 'Thirty years of capital campaign work for Canadian nonprofits, rebuilt into a model the small-to-mid-sized organization can afford to run.' },

@@ -14,9 +14,13 @@ import {
 type Stage = 'intro' | 'quiz' | 'capture' | 'results';
 
 export const Route = createFileRoute('/scorecard')({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: 'Capital Campaign Readiness Scorecard — HPC' },
+      { property: 'og:type', content: 'website' },
+      { name: 'twitter:card', content: 'summary_large_image' },
+      { property: 'og:url', content: 'https://www.hpc.agency/scorecard' },
       { name: 'description', content: 'Twelve honest questions and a real readiness score. Find out whether your organization is ready to launch a capital campaign — and what to fix first.' },
       { property: 'og:title', content: 'Capital Campaign Readiness Scorecard — HPC' },
       { property: 'og:description', content: 'Twelve honest questions and a real readiness score. Find out whether your organization is ready to launch a capital campaign — and what to fix first.' },

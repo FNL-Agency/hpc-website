@@ -1,9 +1,11 @@
 import { createFileRoute } from '@tanstack/react-router';
 
 export const Route = createFileRoute('/book')({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: 'Book a Call — HPC' },
+      { property: 'og:url', content: 'https://www.hpc.agency/book' },
       { name: 'description', content: 'Book a 30-minute call with HPC to talk through your capital campaign.' },
       { property: 'og:title', content: 'Book a Call — HPC' },
       { property: 'og:description', content: 'Book a 30-minute call with HPC to talk through your capital campaign.' },
