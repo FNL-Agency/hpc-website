@@ -8,6 +8,13 @@
       "when": 1796334849151,
       "tag": "0000_create_scorecard_submissions",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796335025013,
+      "tag": "0001_validate_scorecard_submission_access",
+      "breakpoints": true
     }
   ]
 }
