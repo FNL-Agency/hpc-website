@@ -36,6 +36,37 @@ export type Database = {
         }
         Relationships: []
       }
+      scorecard_submissions: {
+        Row: {
+          answers: number[]
+          created_at: string
+          email: string
+          id: string
+          name: string
+          organization: string
+          score: number
+        }
+        ComputedFields: never
+        Insert: {
+          answers: number[]
+          created_at?: string
+          email: string
+          id?: string
+          name: string
+          organization: string
+          score: number
+        }
+        Update: {
+          answers?: number[]
+          created_at?: string
+          email?: string
+          id?: string
+          name?: string
+          organization?: string
+          score?: number
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never

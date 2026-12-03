@@ -722,6 +722,14 @@
   .scorecard-intro-meta span { margin: 0 8px; }
   .scorecard-quiz-section { padding: clamp(50px, 7vw, 90px) 0; background: var(--paper); min-height: 78vh; }
   .scorecard-quiz-container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  .scorecard-capture-container { max-width: 600px; }
+  .scorecard-capture-title { font-family: var(--font-display); font-size: 42px; font-weight: 400; line-height: 1.15; letter-spacing: 0; margin: 16px 0 32px; }
+  .scorecard-capture-form { display: grid; gap: 10px; }
+  .scorecard-capture-form label { font-family: var(--font-body); font-size: 15px; font-weight: 600; color: var(--ink); }
+  .scorecard-capture-form input { width: 100%; min-height: 50px; border: 1.5px solid var(--rule-strong); border-radius: 4px; background: var(--paper); color: var(--ink); font: inherit; padding: 12px 14px; margin-bottom: 14px; }
+  .scorecard-capture-form input:focus { outline: 2px solid var(--blueprint); outline-offset: 2px; }
+  .scorecard-capture-form .scorecard-capture-submit { min-height: 52px; margin: 8px 0 16px; }
+  .scorecard-capture-error { color: var(--orange-deep); font-size: 14px; }
   .quiz-progress { margin-bottom: 36px; }
   .quiz-progress-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-family: var(--font-body); font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-mid); }
   .quiz-progress-current { color: var(--orange-deep); }

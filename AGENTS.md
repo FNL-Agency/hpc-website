@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Scorecard contact capture uses a validated public server function with insert-only database access; results unlock only after storage succeeds, and owner email failures never discard saved submissions.

@@ -2,6 +2,7 @@ import { createFileRoute } from '@tanstack/react-router';
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { BookLink } from '../components/Links';
+import ScorecardCapture from '@/components/ScorecardCapture';
 import {
   MAX_ANSWER,
   SCORECARD_QUESTIONS,
@@ -10,7 +11,7 @@ import {
   tierWord,
 } from '../data/scorecard';
 
-type Stage = 'intro' | 'quiz' | 'results';
+type Stage = 'intro' | 'quiz' | 'capture' | 'results';
 
 export const Route = createFileRoute('/scorecard')({
   head: () => ({
@@ -55,7 +56,7 @@ function ScorecardPage() {
     // Brief pause so the selection is visible before advancing.
     window.setTimeout(() => {
       if (index < SCORECARD_QUESTIONS.length - 1) setIndex((i) => i + 1);
-      else setStage('results');
+      else setStage('capture');
     }, 220);
   };
 
@@ -70,6 +71,7 @@ function ScorecardPage() {
           onBack={() => setIndex((i) => Math.max(0, i - 1))}
         />
       )}
+      {stage === 'capture' && <ScorecardCapture answers={answers} onComplete={() => setStage('results')} onBack={() => { setIndex(SCORECARD_QUESTIONS.length - 1); setStage('quiz'); }} />}
       {stage === 'results' && <Results answers={answers} onRetake={retake} />}
     </main>
   );
@@ -106,7 +108,7 @@ function Intro({ onStart }: { onStart: () => void }) {
             Begin the scorecard <span className="arrow">→</span>
           </button>
           <p className="scorecard-intro-meta">
-            <span>Free</span>·<span>No email required</span>·<span>8 minutes</span>
+            <span>Free</span>·<span>8 minutes</span>
           </p>
         </div>
       </section>
@@ -125,8 +127,9 @@ function Quiz({
   onSelect: (v: number) => void;
   onBack: () => void;
 }) {
-  const q = SCORECARD_QUESTIONS[index]!;
+  const q = SCORECARD_QUESTIONS[index];
   const total = SCORECARD_QUESTIONS.length;
+  if (!q) return null;
 
   return (
     <div className="scorecard-stage active">

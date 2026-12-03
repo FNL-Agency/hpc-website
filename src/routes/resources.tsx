@@ -71,7 +71,7 @@ function ResourcesPage() {
             <header className="res-section-header">
               <span className="eyebrow">Free tools</span>
               <h2 className="display-2">Use these <em className="serif">today.</em></h2>
-              <p className="lede">Two tools that show you exactly where you stand. No email gate on either one.</p>
+              <p className="lede">Two free tools that show you exactly where you stand.</p>
             </header>
 
             <div className="tools-grid">
